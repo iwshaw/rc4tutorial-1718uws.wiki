@@ -9,7 +9,7 @@ Editable locally using atom!
 ***
 [RC4](RC4)
 
-[Dobots](The robot arms)
+[The robot arms](Dobots)
 
 [another change goes here](changes)
 
