@@ -8,5 +8,9 @@ Editable locally using atom!
 
 ***
 [RC4](RC4)
+<<<<<<< HEAD
 
 [Dobots](The robot arms)
+=======
+[another change goes here](changes)
+>>>>>>> 797b9c58bceb82b4e352d51099daa5f4650df06b
